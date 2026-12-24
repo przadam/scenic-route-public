@@ -10,7 +10,7 @@ A lighthearted squad shooter for Android. Collect a squad, pick a hero and get t
 2. Under *Assets*, tap the file that ends in `.apk`.
 3. Open the downloaded file. If Android asks, allow your browser to install apps.
 
-Installing a newer version over an older one keeps your progress. The game needs no permissions.
+Installing a newer version over an older one keeps your progress. The game asks for no access to your data; the only permission it uses is vibration.
 
 ## Credits
 
